@@ -44,11 +44,11 @@ My research centers on the intersection of security for AI and AI for security.
 
 ## Publications
 
-1. **Qian, Y.**, Qian, K., He, X., [Chen, L.](https://chenligeng.github.io), Zhang, J., [Zhang, T.](https://z472421519.github.io/), [Wei, H.](https://s1awwhy.github.io/), Wang, L., Wu, H., & Mao, B. (2026, November). Mind the Gap: Action Rebinding Attacks against Android GUI Agents. In The 33rd ACM Conference on Computer and Communications Security (CCS). (CCF-A Conference)
+1. **Qian, Y.**, Qian, K., He, X., [Chen, L.](https://chenligeng.github.io), Zhang, J., [Zhang, T.](https://z472421519.github.io/), [Wei, H.](https://s1awwhy.github.io/), Wang, L., [Wu, H.](https://hackhao.github.io/), & Mao, B. (2026, November). Mind the Gap: Action Rebinding Attacks against Android GUI Agents. In The 33rd ACM Conference on Computer and Communications Security (CCS). (CCF-A Conference)
 
-2. He, X., Chen, Y., **Qian, Y.**, [Wei, H.](https://s1awwhy.github.io/), [Chen, L.](https://chenligeng.github.io), Fu, Z., Wang, L., Wu, H., & Mao, B. (2026, August). When Context Gets Root: Privilege Escalation in LLM Harnesses. arXiv preprint [arXiv:2608.27299](https://arxiv.org/abs/2608.27299).
+2. He, X., Chen, Y., **Qian, Y.**, [Wei, H.](https://s1awwhy.github.io/), [Chen, L.](https://chenligeng.github.io), Fu, Z., Wang, L., [Wu, H.](https://hackhao.github.io/), & Mao, B. (2026, August). When Context Gets Root: Privilege Escalation in LLM Harnesses. arXiv preprint [arXiv:2608.27299](https://arxiv.org/abs/2608.27299).
 
-3. **Qian, Y**., Peng, F., Wu, H., [Chen, L.](https://chenligeng.github.io), & Mao, B. (2025, November). Uncovering Prompt Elements: Cloning System Prompts from Behavioral Traces. In 2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE) (pp. 457-468). IEEE. (CCF-A Conference)
+3. **Qian, Y**., Peng, F., [Wu, H.](https://hackhao.github.io/), [Chen, L.](https://chenligeng.github.io), & Mao, B. (2025, November). Uncovering Prompt Elements: Cloning System Prompts from Behavioral Traces. In 2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE) (pp. 457-468). IEEE. (CCF-A Conference)
 
 4. [Chen, L.](https://chenligeng.github.io), [He, Z.](https://hzlclock.wordpress.com), **Qian, Y.**, & Mao, B. (2025). CATI++: Empirical Study and Evaluation for Adjacent Instruction Enhanced Type Inference. The Computer Journal, bxaf004. (CCF-B Journal)
 
@@ -56,7 +56,7 @@ My research centers on the intersection of security for AI and AI for security.
 
 6. **Qian, Y.**, [Chen, L.](https://chenligeng.github.io), Wang, Y., & Mao, B. (2022, December). Nimbus: Toward Speed Up Function Signature Recovery via Input Resizing and Multi-Task Learning. In 2022 IEEE 22nd International Conference on Software Quality, Reliability and Security (QRS) (pp. 454-463). IEEE. (CCF-C Conference)
    
-7. [Chen, L.](https://chenligeng.github.io), [He, Z.](https://hzlclock.wordpress.com), Wu, H., Xu, F., **Qian, Y.**, & Mao, B. (2022, March). Dicomp: Lightweight Data-Driven Inference of Binary Compiler Provenance with High Accuracy. In 2022 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER) (pp. 112-122). IEEE. (CCF-B Conference)
+7. [Chen, L.](https://chenligeng.github.io), [He, Z.](https://hzlclock.wordpress.com), [Wu, H.](https://hackhao.github.io/), Xu, F., **Qian, Y.**, & Mao, B. (2022, March). Dicomp: Lightweight Data-Driven Inference of Binary Compiler Provenance with High Accuracy. In 2022 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER) (pp. 112-122). IEEE. (CCF-B Conference)
 
 ## Honors & Awards
 
