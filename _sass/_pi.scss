@@ -1,39 +1,7 @@
-body.academic-wide.pi-editorial #main {
-  display: block;
-  max-width: 1320px;
-  padding-inline: clamp(1rem, 3vw, 2rem);
-
-  > .archive {
-    float: none;
-    width: 100%;
-    margin: 0;
-    padding: 0;
-  }
-
-  .page__title {
-    margin: 0 0 0.65rem;
-    font-size: 25px;
-  }
-}
-
 .pi-page {
   font-size: clamp(18px, 1.5vw, 20px);
   line-height: 1.65;
   overflow-wrap: break-word;
-
-  &__hero {
-    display: grid;
-    gap: 1.75rem;
-    padding: clamp(1.35rem, 3vw, 2.6rem) 0;
-    border-top: 2px solid $academic-link;
-    border-bottom: 1px solid $academic-border;
-
-    @include breakpoint($large) {
-      grid-template-columns: minmax(0, 1fr) minmax(12rem, 0.28fr);
-      align-items: center;
-      gap: 2.75rem;
-    }
-  }
 
   &__lead {
     max-width: 28ch;
@@ -65,39 +33,6 @@ body.academic-wide.pi-editorial #main {
       width: 100%;
       height: auto;
       border-radius: 6px;
-    }
-  }
-
-  &__contents {
-    padding-top: 1rem;
-    border-top: 1px solid $academic-border;
-    font: 16px/1.45 $sans-serif;
-
-    @include breakpoint($large) {
-      grid-column: 2;
-      grid-row: 1;
-      padding: 0 0 0 1.25rem;
-      border-top: none;
-      border-left: 1px solid $academic-border;
-    }
-
-    p {
-      margin: 0 0 0.4rem;
-      font-weight: 700;
-    }
-
-    ul {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem 1rem;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-
-      @include breakpoint($large) {
-        display: grid;
-        gap: 0.45rem;
-      }
     }
   }
 

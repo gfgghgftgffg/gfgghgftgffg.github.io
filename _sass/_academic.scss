@@ -145,7 +145,7 @@ body.academic-wide {
   }
 
   /*
-     Wide grid: 220px profile rail, 32px gap, fluid content column.
+     Wide grid: responsive profile rail, 32px gap, fluid content column.
      ========================================================================== */
 
   #main {
@@ -155,7 +155,7 @@ body.academic-wide {
   @include breakpoint($large) {
     #main {
       display: grid;
-      grid-template-columns: 220px minmax(0, 1fr);
+      grid-template-columns: clamp(240px, 21vw, 280px) minmax(0, 1fr);
       column-gap: 32px;
       align-items: start;
     }

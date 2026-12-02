@@ -2,8 +2,8 @@
 layout: archive
 title: "Why Pi"
 permalink: /pi/
-author_profile: false
-classes: "academic-wide pi-editorial academic-pi"
+author_profile: true
+classes: "academic-wide academic-pi"
 excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers, High Level summaries, and Task Router."
 ---
 
@@ -36,16 +36,6 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
         <a href="{{ pi_source }}/README.zh-CN.md" lang="zh-CN">中文文档</a>
       </div>
     </div>
-    <nav class="pi-page__contents" aria-labelledby="pi-contents-label">
-      <p id="pi-contents-label">On this page</p>
-      <ul>
-        <li><a href="#pi-why-pi">Why Pi</a></li>
-        <li><a href="#pi-why-lean">Lean Wrappers for Pi Tools</a></li>
-        <li><a href="#pi-high-level">High Level</a></li>
-        <li><a href="#pi-task-router">Task Router</a></li>
-        <li><a href="#pi-packages">Extension packages</a></li>
-      </ul>
-    </nav>
   </header>
 
   <section class="pi-page__section pi-page__section--illustrated" aria-labelledby="pi-why-lean">
@@ -157,21 +147,14 @@ options = [
     </ul>
   </section>
 
-  <section class="pi-page__section" aria-labelledby="pi-maintenance">
-    <h3 id="pi-maintenance">Upstream credit and maintenance</h3>
-    <p>Each package has its own version and can be installed separately. The web, todo, and subagent wrappers adapt work by kunkun9527 over the upstream engines by nicobailon, juicesharp, and tintinweb. The Goal wrapper sits over tmonk’s runtime, and Sync and High Level build on work by MuratAitov and z472421519.</p>
-    <p><a href="{{ pi_repo }}#attribution">Upstream projects and contributors</a> · <a href="{{ pi_source }}/docs/maintenance.md">Maintenance policy</a></p>
-  </section>
-
-  </section>
-
   <section class="pi-page__section" aria-labelledby="pi-related">
-    <h2 id="pi-related">Related projects</h2>
+    <h3 id="pi-related">Related projects</h3>
     <ul class="pi-page__related">
       <li>Cross-platform instructions for setting up Pi. <a href="https://github.com/gfgghgftgffg/amox-agent-bootstrap/blob/main/setup_for_pi.md">Amox Agent Bootstrap</a></li>
       <li>The standalone routing project for Codex and Pi. <a href="https://github.com/gfgghgftgffg/task-router">Task Router</a></li>
     </ul>
     <a href="{{ '/projects/' | relative_url }}">All projects</a>
+  </section>
   </section>
 </div>
 
