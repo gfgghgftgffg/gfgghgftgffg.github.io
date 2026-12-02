@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Pi"
+title: "Why Pi"
 permalink: /pi/
 author_profile: false
 classes: "academic-wide pi-editorial academic-pi"
@@ -11,33 +11,7 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
 {% assign pi_source = pi_repo | append: "/blob/main" %}
 
 <div class="pi-page">
-  <header class="pi-page__hero">
-    <div>
-      <p class="pi-page__lead">A minimal coding harness built to be extended</p>
-      <p class="pi-page__deck">Pi starts with a compact terminal interface and a small set of tools. Amox Pi Extensions Lean adds seven separately installable packages, including lean tool wrappers, terminal summaries, and routing for delegated work.</p>
-      <div class="pi-page__links">
-        <a class="project-showcase__link" href="{{ pi_repo }}"><i class="fab fa-github" aria-hidden="true"></i> View repository</a>
-        <a href="{{ pi_repo }}#installation">Installation</a>
-        <a href="{{ pi_source }}/README.zh-CN.md" lang="zh-CN">中文文档</a>
-      </div>
-    </div>
-    <a class="pi-page__screenshot" href="{{ '/images/pi/my-pi-example.png' | relative_url }}" aria-label="Open the full-size Pi terminal screenshot">
-      <img src="{{ '/images/pi/my-pi-example.png' | relative_url }}" width="1880" height="1271" alt="Pi terminal session with a detailed answer about CUDA and a High Level summary card below it.">
-    </a>
-    <nav class="pi-page__contents" aria-labelledby="pi-contents-label">
-      <p id="pi-contents-label">On this page</p>
-      <ul>
-        <li><a href="#pi-why-pi">Why I like Pi</a></li>
-        <li><a href="#pi-why-lean">Why Lean?</a></li>
-        <li><a href="#pi-high-level">High Level</a></li>
-        <li><a href="#pi-task-router">Task Router</a></li>
-        <li><a href="#pi-packages">Extension packages</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <section class="pi-page__section pi-page__section--illustrated" aria-labelledby="pi-why-pi">
-    <h2 id="pi-why-pi">Why I like Pi</h2>
+  <section class="pi-page__section pi-page__section--illustrated" id="pi-why-pi" aria-label="Why Pi">
     <div class="pi-page__prose">
       <p>I like Pi because it starts with a small default setup and gives me a lot of room to customize it. With its four default tools, Pi 1.7.0 starts with a system prompt of about 2,300 characters. The bundled GPT-6 Astra instructions in Codex 0.164.0, for example, run to about 21,400 characters.</p>
       <p>Pi’s extension API lets me choose what to add. I can install tools and slash commands individually, change what the terminal displays, and combine those pieces to fit how I work.</p>
@@ -51,8 +25,31 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
     </figure>
   </section>
 
+  <section class="pi-page__suite" aria-labelledby="pi-extensions">
+  <header class="pi-page__hero">
+    <div>
+      <h2 class="pi-page__lead" id="pi-extensions">Amox Pi Extensions Lean</h2>
+      <p class="pi-page__deck">Pi starts with a compact terminal interface and a small set of tools. Amox Pi Extensions Lean adds seven separately installable packages, including lean tool wrappers, terminal summaries, and routing for delegated work.</p>
+      <div class="pi-page__links">
+        <a class="project-showcase__link" href="{{ pi_repo }}"><i class="fab fa-github" aria-hidden="true"></i> View repository</a>
+        <a href="{{ pi_repo }}#installation">Installation</a>
+        <a href="{{ pi_source }}/README.zh-CN.md" lang="zh-CN">中文文档</a>
+      </div>
+    </div>
+    <nav class="pi-page__contents" aria-labelledby="pi-contents-label">
+      <p id="pi-contents-label">On this page</p>
+      <ul>
+        <li><a href="#pi-why-pi">Why Pi</a></li>
+        <li><a href="#pi-why-lean">Lean Wrappers for Pi Tools</a></li>
+        <li><a href="#pi-high-level">High Level</a></li>
+        <li><a href="#pi-task-router">Task Router</a></li>
+        <li><a href="#pi-packages">Extension packages</a></li>
+      </ul>
+    </nav>
+  </header>
+
   <section class="pi-page__section pi-page__section--illustrated" aria-labelledby="pi-why-lean">
-    <h2 id="pi-why-lean">Why Lean?</h2>
+    <h3 id="pi-why-lean">Lean Wrappers for Pi Tools</h3>
     <div class="pi-page__prose">
       <p>Lean wrappers reduce the amount of tool text Pi carries into a session and keep the everyday options easy to find.</p>
       <ul>
@@ -73,12 +70,15 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
   </section>
 
   <section class="pi-page__section" aria-labelledby="pi-high-level">
-    <h2 id="pi-high-level">High Level</h2>
+    <h3 id="pi-high-level">High Level</h3>
     <p>High Level makes long Pi sessions easier to revisit. A compact terminal card shows the main points first, and the full reply remains available for detail. The card stays outside later model context.</p>
     <p>The <code>/hl-history</code> command lists cards from all branches of the current session, with options to open the original reply or regenerate the card.</p>
     <p>Users can request a card with <code>+hl</code> or <code>/hl</code>. When a threshold mode is enabled, High Level also generates cards automatically for replies past a character or line limit. Each summary uses a separate provider request with its own model and thinking settings. In the terminal, High Level integrates with a clickable <code>HL</code> pill in <code>pi-starline</code> and falls back to native Pi menus when Starline is absent.</p>
+    <a class="pi-page__screenshot" href="{{ '/images/pi/my-pi-example.png' | relative_url }}" aria-label="Open the full-size Pi terminal screenshot">
+      <img src="{{ '/images/pi/my-pi-example.png' | relative_url }}" width="1880" height="1271" loading="lazy" alt="Pi terminal session with a detailed answer about CUDA and a High Level summary card below it.">
+    </a>
     <div class="pi-page__example" data-preview-switch>
-      <h3>A reply and its High Level card</h3>
+      <h4>A reply and its High Level card</h4>
       <p>Pi generated this 218-word reply for a sample documentation project, and the <code>+hl</code> marker produced the accompanying card.</p>
       <div class="academic-choices" role="group" aria-label="High Level preview" data-preview-controls hidden>
         <button type="button" data-preview="pi-full-reply" aria-controls="pi-full-reply" aria-pressed="false">Original reply</button>
@@ -86,7 +86,7 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
       </div>
       <div class="pi-page__example-pair">
         <div id="pi-full-reply" data-preview-panel>
-          <h4 id="pi-original-reply">Original reply</h4>
+          <h5 id="pi-original-reply">Original reply</h5>
           <div class="pi-page__transcript" role="region" aria-labelledby="pi-original-reply" tabindex="0">
             <p>The sample documentation project now indexes documentation at build time and stores each section’s title, heading, and URL. Search results present the page title and the matching heading, and each result links to the corresponding section anchor. The build completed successfully, and the keyboard navigation checks passed. At present, the reported results cover the build and keyboard navigation checks only.</p>
             <p>Including the section heading in each result helps distinguish multiple matches from the same page. A reader can identify which passage is relevant without opening the page first. The link to the section anchor allows the reader to move directly to that passage rather than scanning the full document.</p>
@@ -95,7 +95,7 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
           </div>
         </div>
         <div id="pi-summary-card" data-preview-panel>
-          <h4>High Level card</h4>
+          <h5>High Level card</h5>
           <ul>
             <li>The project now builds a docs index at build time storing each section’s title, heading, and URL; results show the page title and heading and link to the section anchor.</li>
             <li>Build and keyboard navigation checks passed; only those checks are currently reported.</li>
@@ -110,12 +110,12 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
   </section>
 
   <section class="pi-page__section" aria-labelledby="pi-task-router">
-    <h2 id="pi-task-router">Task Router</h2>
+    <h3 id="pi-task-router">Task Router</h3>
     <p>Task Router lets the main agent choose a subagent configuration for each task. Simple and complex tasks can go to different model and thinking-level combinations even when they share the same role, such as <code>coding</code>.</p>
     <p>Users describe the work and any division of labor in plain language. The main agent breaks the request into subtasks, assigns roles such as <code>search</code>, <code>coding</code>, and <code>verify</code>, and brings the results together. Each role defines the job, its instructions, and the Pi tools available to the worker.</p>
     <p>Within a role, the main agent reads the task description alongside each candidate’s <code>when</code> guidance, so the fit depends on how well it judges the task’s scope, complexity, and risk.</p>
     <div class="pi-page__example">
-      <h3>Candidate selection in the coding role</h3>
+      <h4>Candidate selection in the coding role</h4>
       <p>This <code>coding</code> role defines three candidate configurations, each pairing a model with a thinking level and guidance on when to use it. The main agent can pick DeepSeek Flash at <code>high</code> for a low-risk rename, or step up to <code>max</code> on the same model for a standard implementation with clear boundaries. A complex parser change affecting several modules can go to GPT-6.2 Sol at <code>xhigh</code>.</p>
       <div class="pi-scenarios" data-preview-switch>
         <div class="academic-choices" role="group" aria-label="Coding scenario" data-preview-controls hidden>
@@ -145,7 +145,7 @@ options = [
   </section>
 
   <section class="pi-page__section" aria-labelledby="pi-packages">
-    <h2 id="pi-packages">Extension packages</h2>
+    <h3 id="pi-packages">Extension packages</h3>
     <ul class="pi-page__packages">
       <li><a href="{{ pi_source }}/packages/pi-web-access-lean/README.md">pi-web-access-lean</a><span>Web search, claim verification, page fetching, stored-result pagination, and local PDF extraction.</span></li>
       <li><a href="{{ pi_source }}/packages/rpiv-todo-lean/README.md">rpiv-todo-lean</a><span>Session task lists, dependencies, batch creation, and a collapsible progress panel.</span></li>
@@ -158,9 +158,11 @@ options = [
   </section>
 
   <section class="pi-page__section" aria-labelledby="pi-maintenance">
-    <h2 id="pi-maintenance">Upstream credit and maintenance</h2>
+    <h3 id="pi-maintenance">Upstream credit and maintenance</h3>
     <p>Each package has its own version and can be installed separately. The web, todo, and subagent wrappers adapt work by kunkun9527 over the upstream engines by nicobailon, juicesharp, and tintinweb. The Goal wrapper sits over tmonk’s runtime, and Sync and High Level build on work by MuratAitov and z472421519.</p>
     <p><a href="{{ pi_repo }}#attribution">Upstream projects and contributors</a> · <a href="{{ pi_source }}/docs/maintenance.md">Maintenance policy</a></p>
+  </section>
+
   </section>
 
   <section class="pi-page__section" aria-labelledby="pi-related">

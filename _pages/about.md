@@ -77,5 +77,3 @@ My research centers on the intersection of security for AI and AI for security.
 </ul>
 
 </section>
-
-{% include quote-audio.html %}

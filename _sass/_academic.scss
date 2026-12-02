@@ -798,9 +798,15 @@ body.academic-wide.academic-home {
     }
   }
 
-  .quote-audio {
-    margin: 1rem 0;
+  .sidebar .quote-audio {
+    margin: 0.65rem 0 0;
     border-radius: $home-radius;
+
+    .quote-audio__caption {
+      font-family: $academic-body-serif;
+      font-size: 0.85rem;
+      overflow-wrap: anywhere;
+    }
   }
 }
 

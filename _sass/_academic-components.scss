@@ -137,12 +137,40 @@ body.academic-wide.academic-projects {
   }
 }
 
-body.academic-wide.academic-pi .pi-page {
-  display: grid;
-  gap: 1rem;
+body.academic-wide.academic-pi #main .page__title {
+  font-size: clamp(2.3rem, 4vw, 3.2rem);
+}
 
-  .pi-page__lead { font-size: clamp(2rem, 4vw, 3.2rem); }
+body.academic-wide.academic-pi .pi-page {
+  &,
+  .pi-page__suite {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .pi-page__lead { font-size: clamp(1.75rem, 3.5vw, 2.5rem); }
   .pi-page__hero { gap: 1rem; }
+
+  .pi-page__section > h3 {
+    grid-column: 1 / -1;
+    margin: 0 0 0.65rem;
+    font-size: clamp(1.5rem, 2.8vw, 2rem);
+    line-height: 1.2;
+    scroll-margin-top: 1rem;
+  }
+
+  .pi-page__example > h4 {
+    margin: 0 0 0.45rem;
+    color: $academic-heading;
+    font: 600 clamp(1.3rem, 2.2vw, 1.65rem)/1.15 $academic-heading-serif;
+  }
+
+  .pi-page__example-pair h5 { margin: 0 0 0.5rem; }
+
+  #pi-high-level ~ .pi-page__screenshot {
+    max-width: 50rem;
+    margin-top: 1rem;
+  }
   .pi-page__contents { font-family: $academic-body-serif; }
   .pi-page__example .academic-choices { margin: 0.6rem 0; }
 
