@@ -4,7 +4,7 @@
   <div class="sidebar sticky">
   {% if page.author_profile or layout.author_profile %}{% include author-profile.html %}{% endif %}
   {% if page.url == "/" and page.classes contains "academic-home" %}
-    <nav class="home-section-nav" aria-label="On this page">
+    <nav class="academic-section-nav" aria-label="On this page">
       <p>On this page</p>
       <ul>
         <li><a href="#about-me">About me</a></li>
@@ -15,7 +15,7 @@
     </nav>
     {% include quote-audio.html %}
   {% elsif page.classes contains "academic-pi" %}
-    <nav class="pi-page__contents" aria-label="On this page">
+    <nav class="academic-section-nav" aria-label="On this page">
       <p>On this page</p>
       <ul>
         <li><a href="#pi-why-pi">Why Pi</a></li>

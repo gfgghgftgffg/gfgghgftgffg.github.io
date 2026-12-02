@@ -137,23 +137,8 @@ body.academic-wide.academic-projects {
   }
 }
 
-body.academic-wide.academic-pi {
-  #main .page__title { font-size: clamp(2.3rem, 4vw, 3.2rem); }
-
-  .pi-page__contents {
-    display: none;
-    margin-top: 1rem;
-    padding-top: 0.8rem;
-    border-top: 1px solid $academic-border;
-
-    @include breakpoint($large) { display: block; }
-
-    p { margin: 0 0 0.35rem; }
-    ul { margin: 0; padding: 0; list-style: none; }
-    li + li { margin-top: 0.45rem; }
-    p, li { font-family: inherit; font-size: 0.85rem; }
-    p { font-weight: 650; }
-  }
+body.academic-wide.academic-pi #main .page__title {
+  font-size: clamp(2.3rem, 4vw, 3.2rem);
 }
 
 body.academic-wide.academic-pi .pi-page {
@@ -217,6 +202,14 @@ body.academic-wide.academic-pi .pi-page {
 
       &:only-child { grid-column: 1 / -1; }
     }
+  }
+
+  .pi-page__packages--featured {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 27rem;
+    margin-top: 1.5rem;
+
+    li { padding: 0.85rem 1rem; }
   }
 
   .pi-scenarios [data-preview-panel] {

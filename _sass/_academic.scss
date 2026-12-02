@@ -285,6 +285,64 @@ body.academic-wide {
     }
   }
 
+  .sidebar > [itemtype="http://schema.org/Person"],
+  .academic-section-nav {
+    min-width: 0;
+    padding: 0.9rem;
+    border: 1px solid $academic-border;
+    border-radius: 12px;
+    background-color: #fffefa;
+  }
+
+  .sidebar .author__avatar img {
+    max-width: 104px;
+    padding: 0;
+    border-radius: 12px;
+  }
+
+  .sidebar .author__name {
+    font-weight: 650;
+  }
+
+  .sidebar .author__bio {
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+
+  .academic-section-nav {
+    display: none;
+    margin-top: 0.65rem;
+    font-family: $academic-body-serif;
+
+    p {
+      margin: 0 0 0.45rem;
+      color: $academic-heading;
+      font-weight: 650;
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    a {
+      display: block;
+      padding: 0.3rem 0;
+    }
+  }
+
+  @include breakpoint($large) {
+    #main > .sidebar {
+      position: sticky;
+      top: 1rem;
+    }
+
+    .academic-section-nav {
+      display: block;
+    }
+  }
+
   /*
      Honors and awards list
      ========================================================================== */
@@ -636,9 +694,7 @@ body.academic-wide.academic-home {
     font-weight: 650;
   }
 
-  .home-module,
-  .sidebar > [itemtype="http://schema.org/Person"],
-  .home-section-nav {
+  .home-module {
     min-width: 0;
     border: 1px solid $academic-border;
     border-radius: $home-radius;
@@ -667,60 +723,6 @@ body.academic-wide.academic-home {
 
     p:first-child {
       font-size: 1.05em;
-    }
-  }
-
-  .sidebar > [itemtype="http://schema.org/Person"],
-  .home-section-nav {
-    padding: 0.9rem;
-  }
-
-  .sidebar .author__avatar img {
-    max-width: 104px;
-    padding: 0;
-    border-radius: $home-radius;
-  }
-
-  .sidebar .author__name {
-    font-weight: 650;
-  }
-
-  .sidebar .author__bio {
-    font-size: 0.9rem;
-    line-height: 1.45;
-  }
-
-  .home-section-nav {
-    display: none;
-    margin-top: 0.65rem;
-    font-family: $academic-body-serif;
-
-    p {
-      margin: 0 0 0.45rem;
-      color: $academic-heading;
-      font-weight: 650;
-    }
-
-    ul {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    a {
-      display: block;
-      padding: 0.3rem 0;
-    }
-  }
-
-  @include breakpoint($large) {
-    #main > .sidebar {
-      position: sticky;
-      top: 1rem;
-    }
-
-    .home-section-nav {
-      display: block;
     }
   }
 
