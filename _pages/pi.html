@@ -59,7 +59,6 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
       </ul>
       <p>Models with stronger instruction following can often work from shorter tool definitions when the purpose, inputs, and constraints are clear.</p>
       <p>OpenAI’s GPT-5.6 Sol prompting guide recommends starting with a working prompt and removing repeated instructions or tool descriptions one group at a time, then running the same evaluations. kunkun9527’s Pi guide applies a similar idea to extensions. It keeps constraints in schemas and code and moves rarely needed options into on-demand help. <a href="https://developers.openai.com/api/docs/guides/prompt-guidance-gpt-5p6">OpenAI prompting guide</a> · <a href="https://zhuanlan.zhihu.com/p/2087689382069383746" lang="zh-CN">省掉 91% 的工具提示词</a></p>
-      <p>The snapshot applies a fixed character proxy (<code>ceil(characters / 4)</code>) to registered declarations for <code>pi-web-access-lean</code>, <code>rpiv-todo-lean</code>, <code>pi-subagents-lean</code>, and <code>pi-goal-x-lean</code>. <a href="{{ pi_repo }}/blob/c87f9de34f2dec0ec94aaf3e910c9716309ddcdb/maintenance/tool-contracts.json">Pinned contract snapshot</a></p>
     </div>
     <figure class="pi-page__figure">
       <dl class="pi-page__bars">
