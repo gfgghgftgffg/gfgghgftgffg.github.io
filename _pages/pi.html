@@ -3,7 +3,7 @@ layout: archive
 title: "Pi"
 permalink: /pi/
 author_profile: false
-classes: "academic-wide pi-editorial"
+classes: "academic-wide pi-editorial academic-pi"
 excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers, High Level summaries, and Task Router."
 ---
 
@@ -77,11 +77,15 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
     <p>High Level makes long Pi sessions easier to revisit. A compact terminal card shows the main points first, and the full reply remains available for detail. The card stays outside later model context.</p>
     <p>The <code>/hl-history</code> command lists cards from all branches of the current session, with options to open the original reply or regenerate the card.</p>
     <p>Users can request a card with <code>+hl</code> or <code>/hl</code>. When a threshold mode is enabled, High Level also generates cards automatically for replies past a character or line limit. Each summary uses a separate provider request with its own model and thinking settings. In the terminal, High Level integrates with a clickable <code>HL</code> pill in <code>pi-starline</code> and falls back to native Pi menus when Starline is absent.</p>
-    <div class="pi-page__example">
+    <div class="pi-page__example" data-preview-switch>
       <h3>A reply and its High Level card</h3>
       <p>Pi generated this 218-word reply for a sample documentation project, and the <code>+hl</code> marker produced the accompanying card.</p>
+      <div class="academic-choices" role="group" aria-label="High Level preview" data-preview-controls hidden>
+        <button type="button" data-preview="pi-full-reply" aria-controls="pi-full-reply" aria-pressed="false">Original reply</button>
+        <button type="button" data-preview="pi-summary-card" aria-controls="pi-summary-card" aria-pressed="true">High Level card</button>
+      </div>
       <div class="pi-page__example-pair">
-        <div>
+        <div id="pi-full-reply" data-preview-panel>
           <h4 id="pi-original-reply">Original reply</h4>
           <div class="pi-page__transcript" role="region" aria-labelledby="pi-original-reply" tabindex="0">
             <p>The sample documentation project now indexes documentation at build time and stores each section’s title, heading, and URL. Search results present the page title and the matching heading, and each result links to the corresponding section anchor. The build completed successfully, and the keyboard navigation checks passed. At present, the reported results cover the build and keyboard navigation checks only.</p>
@@ -90,7 +94,7 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
             <p>Future checks could cover duplicated headings, renamed anchors, and an empty query. Duplicated headings would test whether results remain distinguishable when section labels repeat. Renamed anchors would test whether links continue to reach the intended passage after source changes. An empty query would test the interface’s behavior when no search term is supplied. These checks are suggested and have not been reported as completed.</p>
           </div>
         </div>
-        <div>
+        <div id="pi-summary-card" data-preview-panel>
           <h4>High Level card</h4>
           <ul>
             <li>The project now builds a docs index at build time storing each section’s title, heading, and URL; results show the page title and heading and link to the section anchor.</li>
@@ -113,7 +117,19 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
     <div class="pi-page__example">
       <h3>Candidate selection in the coding role</h3>
       <p>This <code>coding</code> role defines three candidate configurations, each pairing a model with a thinking level and guidance on when to use it. The main agent can pick DeepSeek Flash at <code>high</code> for a low-risk rename, or step up to <code>max</code> on the same model for a standard implementation with clear boundaries. A complex parser change affecting several modules can go to GPT-6.2 Sol at <code>xhigh</code>.</p>
-      <pre><code>[roles.coding]
+      <div class="pi-scenarios" data-preview-switch>
+        <div class="academic-choices" role="group" aria-label="Coding scenario" data-preview-controls hidden>
+          <button type="button" data-preview="pi-scenario-rename" aria-controls="pi-scenario-rename" aria-pressed="true">Mechanical rename</button>
+          <button type="button" data-preview="pi-scenario-feature" aria-controls="pi-scenario-feature" aria-pressed="false">Standard feature</button>
+          <button type="button" data-preview="pi-scenario-parser" aria-controls="pi-scenario-parser" aria-pressed="false">Parser change</button>
+        </div>
+        <p id="pi-scenario-rename" data-preview-panel><strong>DeepSeek Flash · high</strong><br>Low-risk mechanical changes with clear boundaries.</p>
+        <p id="pi-scenario-feature" data-preview-panel><strong>DeepSeek Flash · max</strong><br>Default implementation with clear boundaries.</p>
+        <p id="pi-scenario-parser" data-preview-panel><strong>GPT-6.2 Sol · xhigh</strong><br>Complex implementation affecting several modules.</p>
+      </div>
+      <details class="pi-routing-config">
+        <summary>View routing.toml example</summary>
+        <pre><code>[roles.coding]
 # Role description, instructions, and tool template omitted.
 model = "deepseek-flash"
 provider = "sub2api-mixed"
@@ -123,6 +139,7 @@ options = [
   { model = "deepseek-flash", provider = "sub2api-mixed", effort = "high", when = "Low-risk mechanical changes with clear boundaries" },
   { model = "gpt-6.2-sol", provider = "sub2api-gpt-only", effort = "xhigh", when = "Extremely complex implementation, or tasks explicitly identified as exceeding the capabilities of default candidates." }
 ]</code></pre>
+      </details>
     </div>
     <p class="pi-page__section-links"><a href="{{ pi_source }}/packages/pi-task-router-lean/README.md">Read the pi-task-router-lean guide</a> · <a href="{{ pi_repo }}/blob/c87f9de34f2dec0ec94aaf3e910c9716309ddcdb/packages/pi-task-router-lean/routing.toml">Source configuration at the example revision</a></p>
   </section>
@@ -155,3 +172,5 @@ options = [
     <a href="{{ '/projects/' | relative_url }}">All projects</a>
   </section>
 </div>
+
+<script src="{{ '/assets/js/academic-components.js' | relative_url }}" defer></script>

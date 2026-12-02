@@ -625,13 +625,6 @@ body.academic-wide.academic-home {
   $home-panel: #fffefa;
   $home-radius: 12px;
   $home-inset: #f8f5ee;
-  $home-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
-
-  .page__content,
-  .sidebar .author__bio,
-  .author__urls {
-    font-family: $home-sans;
-  }
 
   .page__content {
     line-height: 1.65;
@@ -700,7 +693,7 @@ body.academic-wide.academic-home {
   .home-section-nav {
     display: none;
     margin-top: 0.65rem;
-    font-family: $home-sans;
+    font-family: $academic-body-serif;
 
     p {
       margin: 0 0 0.45rem;

@@ -3,11 +3,11 @@ layout: archive
 title: "Projects"
 permalink: /projects/
 author_profile: true
-classes: academic-wide
+classes: "academic-wide academic-projects"
 ---
 
 <div class="projects-page">
-  <section class="projects-intro" aria-label="Project overview">
+  <section class="projects-intro academic-panel" aria-label="Project overview">
     <p class="projects-intro__eyebrow">Open Source</p>
     <p class="projects-intro__lead">Open-source tools for agent setup and delegation, meeting summaries, Windows task capture, and game chat translation.</p>
   </section>
@@ -15,7 +15,7 @@ classes: academic-wide
   <section class="projects-showcase" aria-label="Featured repositories">
     <article class="project-showcase project-showcase--pi" aria-labelledby="projects-pi-title">
       <figure class="project-showcase__media">
-        <img src="{{ '/images/pi/my-pi-example.png' | relative_url }}" width="1880" height="1271" alt="Pi terminal session showing a detailed answer and its High Level summary card." loading="lazy">
+        <a class="image-popup" href="{{ '/images/pi/my-pi-example.png' | relative_url }}"><img src="{{ '/images/pi/my-pi-example.png' | relative_url }}" width="1880" height="1271" alt="Pi terminal session showing a detailed answer and its High Level summary card." loading="lazy"></a>
       </figure>
       <div class="project-showcase__body">
         <p class="project-showcase__category">Developer Tool / Pi Extensions</p>
@@ -81,7 +81,7 @@ classes: academic-wide
 
     <article class="project-showcase project-showcase--meeting">
       <figure class="project-showcase__media">
-        <img src="{{ base_path }}/images/projects/meeting-summary-html.png" alt="Preview of a structured HTML meeting brief" loading="lazy">
+        <a class="image-popup" href="{{ '/images/projects/meeting-summary-html.png' | relative_url }}"><img src="{{ '/images/projects/meeting-summary-html.png' | relative_url }}" alt="Preview of a structured HTML meeting brief" loading="lazy"></a>
       </figure>
       <div class="project-showcase__body">
         <p class="project-showcase__category">Agent Skill / Meeting Intelligence</p>
@@ -98,10 +98,10 @@ classes: academic-wide
       </div>
     </article>
 
-    <article class="project-showcase project-showcase--todo project-showcase--reverse">
+    <article class="project-showcase project-showcase--todo">
       <figure class="project-showcase__media">
-        <video autoplay loop muted playsinline preload="metadata" aria-label="QuickTodoAdder demonstration">
-          <source src="{{ base_path }}/images/projects/quick-todo-adder.mp4" type="video/mp4">
+        <video controls loop muted playsinline preload="metadata" aria-label="QuickTodoAdder demonstration">
+          <source src="{{ '/images/projects/quick-todo-adder.mp4' | relative_url }}" type="video/mp4">
         </video>
       </figure>
       <div class="project-showcase__body">
@@ -121,8 +121,8 @@ classes: academic-wide
 
     <article class="project-showcase project-showcase--dota">
       <figure class="project-showcase__media">
-        <video autoplay loop muted playsinline preload="metadata" aria-label="Dota 2 translator demonstration">
-          <source src="{{ base_path }}/images/projects/dota2-translator.mp4" type="video/mp4">
+        <video controls loop muted playsinline preload="metadata" aria-label="Dota 2 translator demonstration">
+          <source src="{{ '/images/projects/dota2-translator.mp4' | relative_url }}" type="video/mp4">
         </video>
       </figure>
       <div class="project-showcase__body">
