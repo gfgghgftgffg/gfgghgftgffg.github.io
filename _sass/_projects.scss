@@ -28,6 +28,26 @@
   line-height: 1.55;
 }
 
+.projects-pi {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  margin-bottom: 2.5rem;
+  font-size: $type-size-6;
+
+  h2 {
+    margin: 0 0 0.35rem;
+    font-size: $type-size-4;
+  }
+
+  p {
+    max-width: 42rem;
+    margin: 0;
+  }
+}
+
 .projects-showcase {
   border-top: 1px solid $border-color;
 }
@@ -155,12 +175,6 @@
   font-weight: bold;
   line-height: 1.4;
   text-transform: uppercase;
-
-  span {
-    display: inline-block;
-    margin-right: 0.5rem;
-    color: $text-color;
-  }
 }
 
 .project-showcase h2 {

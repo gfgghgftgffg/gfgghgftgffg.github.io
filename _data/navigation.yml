@@ -6,6 +6,9 @@ main:
   - title: "Projects"
     url: /projects/
 
+  - title: "Pi"
+    url: /pi/
+
 # Temporarily hidden until real content is available:
 #  - title: "Teaching"
 #    url: /teaching/
