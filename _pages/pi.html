@@ -39,8 +39,8 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
   <section class="pi-page__section pi-page__section--illustrated" aria-labelledby="pi-why-pi">
     <h2 id="pi-why-pi">Pi’s design</h2>
     <div class="pi-page__prose">
-      <p>Pi’s default terminal keeps the interface sparse, with a short base prompt and four tools for reading, editing, writing, and running commands. Its extension API exposes hooks for tools, slash commands, and terminal UI, so workflows can be assembled from independently installed packages.</p>
-      <p>Codex ships a broader set of built-in workflows, including code review and subagent delegation, alongside model-specific instructions. Pi starts with fewer built-ins and exposes extension hooks for composing a workflow and adapting its terminal interface. The prompt comparison shows one aspect of those defaults.</p>
+      <p>Pi keeps its default terminal sparse, with a short base prompt and four tools for reading, editing, writing, and running commands. Its extension API exposes hooks for tools, slash commands, and terminal UI so users can assemble workflows from independently installed packages.</p>
+      <p>Codex ships more built-in workflows, including code review and subagent delegation, along with model-specific instructions. Those different defaults show up in base prompt length.</p>
     </div>
     <figure class="pi-page__figure pi-page__comparison">
       <dl>
@@ -56,9 +56,9 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
     <div class="pi-page__prose">
       <p>Lean wrappers reduce the amount of tool text Pi carries into a session and keep the everyday options easy to find.</p>
       <ul>
-        <li><strong>Smaller tool prompts.</strong> Across four wrappers, registered tool declarations shrink by about 84% under a character-based measure.</li>
-        <li><strong>Clearer defaults.</strong> The common parameters stay visible. Rare options are available through <code>help</code> or JSON <code>input</code> where supported.</li>
-        <li><strong>Keep upstream behavior.</strong> The wrappers use pinned upstream runtimes and continue to validate inputs.</li>
+        <li>Across four wrappers, registered tool declarations shrink by about 84% under a character-based measure.</li>
+        <li>Common parameters stay visible, while rare options remain available through <code>help</code> or JSON <code>input</code> where supported.</li>
+        <li>The wrappers keep upstream behavior by using pinned upstream runtimes and validating inputs.</li>
       </ul>
       <p>Models with stronger instruction following can often work from shorter tool definitions when the purpose, inputs, and constraints are clear.</p>
       <p>OpenAI’s GPT-5.6 Sol prompting guide recommends starting with a working prompt and removing repeated instructions or tool descriptions one group at a time, then running the same evaluations. kunkun9527’s Pi guide applies a similar idea to extensions. It keeps constraints in schemas and code and moves rarely needed options into on-demand help. <a href="https://developers.openai.com/api/docs/guides/prompt-guidance-gpt-5p6">OpenAI prompting guide</a> · <a href="https://zhuanlan.zhihu.com/p/2087689382069383746" lang="zh-CN">省掉 91% 的工具提示词</a></p>
@@ -74,12 +74,12 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
 
   <section class="pi-page__section" aria-labelledby="pi-high-level">
     <h2 id="pi-high-level">High Level</h2>
-    <p>High Level makes long Pi sessions easier to revisit. A compact terminal card surfaces the key points first, and the full reply remains available for detail. The card stays outside subsequent model context.</p>
-    <p>The <code>/hl-history</code> command lists cards from all branches of the current session and provides actions to open the original reply or regenerate the card.</p>
-    <p>Cards can be requested with <code>+hl</code> or <code>/hl</code>. When a threshold mode is enabled, cards can be generated automatically for replies that pass a character or line threshold. Each summary uses a separate provider request with its own model and thinking settings. In the terminal, it integrates with a clickable <code>HL</code> pill in <code>pi-starline</code> and falls back to native Pi menus when Starline is absent.</p>
+    <p>High Level makes long Pi sessions easier to revisit. A compact terminal card shows the main points first, and the full reply remains available for detail. The card stays outside later model context.</p>
+    <p>The <code>/hl-history</code> command lists cards from all branches of the current session, with options to open the original reply or regenerate the card.</p>
+    <p>Users can request a card with <code>+hl</code> or <code>/hl</code>. When a threshold mode is enabled, High Level also generates cards automatically for replies past a character or line limit. Each summary uses a separate provider request with its own model and thinking settings. In the terminal, High Level integrates with a clickable <code>HL</code> pill in <code>pi-starline</code> and falls back to native Pi menus when Starline is absent.</p>
     <div class="pi-page__example">
       <h3>A reply and its High Level card</h3>
-      <p>Pi generated this 218-word reply for a sample documentation project. The <code>+hl</code> marker generated the accompanying card.</p>
+      <p>Pi generated this 218-word reply for a sample documentation project, and the <code>+hl</code> marker produced the accompanying card.</p>
       <div class="pi-page__example-pair">
         <div>
           <h4 id="pi-original-reply">Original reply</h4>
@@ -109,10 +109,10 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
     <h2 id="pi-task-router">Task Router</h2>
     <p>Task Router lets the main agent choose a subagent configuration for each task. Simple and complex tasks can go to different model and thinking-level combinations even when they share the same role, such as <code>coding</code>.</p>
     <p>Users describe the work and any division of labor in plain language. The main agent breaks the request into subtasks, assigns roles such as <code>search</code>, <code>coding</code>, and <code>verify</code>, and brings the results together. Each role defines the job, its instructions, and the Pi tools available to the worker.</p>
-    <p>Within a role, the main agent reads the task description alongside each candidate’s <code>when</code> guidance. The quality of the choice depends on how well the main agent understands the task’s scope, complexity, and risk.</p>
+    <p>Within a role, the main agent reads the task description alongside each candidate’s <code>when</code> guidance, so the fit depends on how well it judges the task’s scope, complexity, and risk.</p>
     <div class="pi-page__example">
       <h3>Candidate selection in the coding role</h3>
-      <p>The excerpt below shows one role with three candidate configurations. Each pairs a model with a thinking level and specifies when to choose it. For a low-risk rename, the main agent can choose DeepSeek Flash at <code>high</code>. For a standard implementation with clear boundaries, it can use the same model at <code>max</code>. For a complex parser change that affects several modules, it can choose GPT-6.2 Sol at <code>xhigh</code>.</p>
+      <p>This <code>coding</code> role defines three candidate configurations, each pairing a model with a thinking level and guidance on when to use it. The main agent can pick DeepSeek Flash at <code>high</code> for a low-risk rename, or step up to <code>max</code> on the same model for a standard implementation with clear boundaries. A complex parser change affecting several modules can go to GPT-6.2 Sol at <code>xhigh</code>.</p>
       <pre><code>[roles.coding]
 # Role description, instructions, and tool template omitted.
 model = "deepseek-flash"
@@ -142,7 +142,7 @@ options = [
 
   <section class="pi-page__section" aria-labelledby="pi-maintenance">
     <h2 id="pi-maintenance">Upstream credit and maintenance</h2>
-    <p>Each package has its own version and can be installed separately. The web, todo, and subagent wrappers adapt work by kunkun9527 over the upstream engines by nicobailon, juicesharp, and tintinweb; the Goal wrapper sits over tmonk's runtime; and Sync and High Level build on work by MuratAitov and z472421519.</p>
+    <p>Each package has its own version and can be installed separately. The web, todo, and subagent wrappers adapt work by kunkun9527 over the upstream engines by nicobailon, juicesharp, and tintinweb. The Goal wrapper sits over tmonk’s runtime, and Sync and High Level build on work by MuratAitov and z472421519.</p>
     <p><a href="{{ pi_repo }}#attribution">Upstream projects and contributors</a> · <a href="{{ pi_source }}/docs/maintenance.md">Maintenance policy</a></p>
   </section>
 

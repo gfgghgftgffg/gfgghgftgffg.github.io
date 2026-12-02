@@ -12,15 +12,23 @@ classes: academic-wide
     <p class="projects-intro__lead">Open-source tools for agent setup and delegation, meeting summaries, Windows task capture, and game chat translation.</p>
   </section>
 
-  <aside class="projects-pi" aria-labelledby="projects-pi-title">
-    <div>
-      <h2 id="projects-pi-title">Amox Pi Extensions Lean</h2>
-      <p>Seven extensions for compact tool interfaces, goals and delegation, session sync, and terminal summaries.</p>
-    </div>
-    <a class="project-showcase__link" href="{{ '/pi/' | relative_url }}">Read the Pi design notes</a>
-  </aside>
-
   <section class="projects-showcase" aria-label="Featured repositories">
+    <article class="project-showcase project-showcase--pi" aria-labelledby="projects-pi-title">
+      <figure class="project-showcase__media">
+        <img src="{{ '/images/pi/my-pi-example.png' | relative_url }}" width="1880" height="1271" alt="Pi terminal session showing a detailed answer and its High Level summary card." loading="lazy">
+      </figure>
+      <div class="project-showcase__body">
+        <p class="project-showcase__category">Developer Tool / Pi Extensions</p>
+        <h2 id="projects-pi-title">Amox Pi Extensions Lean</h2>
+        <p class="project-showcase__description">Seven independently installable extensions for Pi. Lean wrappers shorten tool definitions, Task Router assigns work to subagents, and High Level turns long replies into summary cards. The suite also includes task tracking, persistent goals, and session sync.</p>
+        <ul class="project-showcase__tags" aria-label="Project topics">
+          <li>Lean tool definitions</li>
+          <li>Subagent routing</li>
+          <li>Terminal summaries</li>
+        </ul>
+        <a class="project-showcase__link" href="{{ '/pi/' | relative_url }}">Read the Pi design notes</a>
+      </div>
+    </article>
     <article class="project-showcase project-showcase--router">
       <figure class="project-showcase__media project-router" aria-label="Core task routing for Codex and Pi: the main agent coordinates specialized roles">
         <div class="project-router__main"><strong>Main agent</strong><span>Direction &amp; decisions</span></div>

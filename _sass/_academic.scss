@@ -497,6 +497,10 @@ body.academic-wide {
     background: #f5f1e9;
   }
 
+  .project-showcase--pi .project-showcase__media {
+    background: #343440;
+  }
+
   .project-showcase--todo .project-showcase__media {
     background: #f7f4ee;
   }
@@ -516,7 +520,7 @@ body.academic-wide {
 
   .project-showcase__description {
     color: $academic-text;
-    font-size: 0.92em;
+    font-size: 1em;
   }
 
   .project-showcase__tags li {

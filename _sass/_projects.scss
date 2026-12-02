@@ -28,26 +28,6 @@
   line-height: 1.55;
 }
 
-.projects-pi {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.75rem 2rem;
-  margin-bottom: 2.5rem;
-  font-size: $type-size-6;
-
-  h2 {
-    margin: 0 0 0.35rem;
-    font-size: $type-size-4;
-  }
-
-  p {
-    max-width: 42rem;
-    margin: 0;
-  }
-}
-
 .projects-showcase {
   border-top: 1px solid $border-color;
 }
@@ -93,6 +73,10 @@
     height: 100%;
     object-fit: cover;
   }
+}
+
+.project-showcase--pi .project-showcase__media img {
+  object-fit: contain;
 }
 
 .project-showcase--meeting .project-showcase__media img {
