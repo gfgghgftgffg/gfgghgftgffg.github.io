@@ -199,6 +199,7 @@ body.academic-wide.academic-pi .pi-page {
 
   .pi-page__packages {
     display: grid;
+    grid-column: 1 / -1;
     gap: 0.5rem;
     border: 0;
 
@@ -213,6 +214,8 @@ body.academic-wide.academic-pi .pi-page {
       border: 1px solid $academic-border;
       border-radius: 7px;
       background: $academic-background;
+
+      &:only-child { grid-column: 1 / -1; }
     }
   }
 

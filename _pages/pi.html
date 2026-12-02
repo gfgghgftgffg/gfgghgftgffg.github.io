@@ -57,6 +57,12 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
       </dl>
       <figcaption>Registered tool declarations for four wrappers, measured in estimated tokens using a fixed character-based formula.</figcaption>
     </figure>
+    <ul class="pi-page__packages">
+      <li><a href="{{ pi_source }}/packages/pi-web-access-lean/README.md">pi-web-access-lean</a><span>Web search, claim verification, page fetching, stored-result pagination, and local PDF extraction.</span></li>
+      <li><a href="{{ pi_source }}/packages/rpiv-todo-lean/README.md">rpiv-todo-lean</a><span>Session task lists, dependencies, batch creation, and a collapsible progress panel.</span></li>
+      <li><a href="{{ pi_source }}/packages/pi-subagents-lean/README.md">pi-subagents-lean</a><span>Inline and background subagents, mid-flight steering, result inspection, and scripted workflows.</span></li>
+      <li><a href="{{ pi_source }}/packages/pi-goal-x-lean/README.md">pi-goal-x-lean</a><span>Persistent goals, milestone tracking, and completion auditing kept under parent-session ownership.</span></li>
+    </ul>
   </section>
 
   <section class="pi-page__section" aria-labelledby="pi-high-level">
@@ -96,7 +102,9 @@ excerpt: "Pi’s extensible coding harness and the design of Lean tool wrappers,
         </div>
       </div>
     </div>
-    <p class="pi-page__section-links"><a href="{{ pi_source }}/packages/amox-high-level/README.md">Read the amox-high-level guide</a></p>
+    <ul class="pi-page__packages">
+      <li><a href="{{ pi_source }}/packages/amox-high-level/README.md">amox-high-level</a><span>Display-only terminal summary cards with branch-aware history, kept outside later model context.</span></li>
+    </ul>
   </section>
 
   <section class="pi-page__section" aria-labelledby="pi-task-router">
@@ -131,19 +139,16 @@ options = [
 ]</code></pre>
       </details>
     </div>
-    <p class="pi-page__section-links"><a href="{{ pi_source }}/packages/pi-task-router-lean/README.md">Read the pi-task-router-lean guide</a> · <a href="{{ pi_repo }}/blob/c87f9de34f2dec0ec94aaf3e910c9716309ddcdb/packages/pi-task-router-lean/routing.toml">Source configuration at the example revision</a></p>
+    <p class="pi-page__section-links"><a href="{{ pi_repo }}/blob/c87f9de34f2dec0ec94aaf3e910c9716309ddcdb/packages/pi-task-router-lean/routing.toml">Source configuration at the example revision</a></p>
+    <ul class="pi-page__packages">
+      <li><a href="{{ pi_source }}/packages/pi-task-router-lean/README.md">pi-task-router-lean</a><span>Role-based routing by model, thinking level, and Pi tool allowlist from <code>routing.toml</code>.</span></li>
+    </ul>
   </section>
 
   <section class="pi-page__section" aria-labelledby="pi-packages">
-    <h3 id="pi-packages">Extension packages</h3>
+    <h3 id="pi-packages">Other Extensions</h3>
     <ul class="pi-page__packages">
-      <li><a href="{{ pi_source }}/packages/pi-web-access-lean/README.md">pi-web-access-lean</a><span>Web search, claim verification, page fetching, stored-result pagination, and local PDF extraction.</span></li>
-      <li><a href="{{ pi_source }}/packages/rpiv-todo-lean/README.md">rpiv-todo-lean</a><span>Session task lists, dependencies, batch creation, and a collapsible progress panel.</span></li>
-      <li><a href="{{ pi_source }}/packages/pi-subagents-lean/README.md">pi-subagents-lean</a><span>Inline and background subagents, mid-flight steering, result inspection, and scripted workflows.</span></li>
-      <li><a href="{{ pi_source }}/packages/pi-task-router-lean/README.md">pi-task-router-lean</a><span>Role-based routing by model, thinking level, and Pi tool allowlist from <code>routing.toml</code>.</span></li>
-      <li><a href="{{ pi_source }}/packages/pi-goal-x-lean/README.md">pi-goal-x-lean</a><span>Persistent goals, milestone tracking, and completion auditing kept under parent-session ownership.</span></li>
       <li><a href="{{ pi_source }}/packages/amox-pi-sync/README.md">amox-pi-sync</a><span>Byte-preserving sync of raw Pi sessions and missions over a private SSH Git repository, with backup and cleanup commands.</span></li>
-      <li><a href="{{ pi_source }}/packages/amox-high-level/README.md">amox-high-level</a><span>Display-only terminal summary cards with branch-aware history, kept outside later model context.</span></li>
     </ul>
   </section>
 
