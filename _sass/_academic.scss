@@ -620,6 +620,197 @@ body.academic-wide {
   }
 }
 
+/* Home only: keep the profile rail and reading order, with clear section boundaries. */
+body.academic-wide.academic-home {
+  $home-panel: #fffefa;
+  $home-radius: 12px;
+  $home-inset: #f8f5ee;
+  $home-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  .page__content,
+  .sidebar .author__bio,
+  .author__urls {
+    font-family: $home-sans;
+  }
+
+  .page__content {
+    line-height: 1.65;
+  }
+
+  .page__title {
+    margin-bottom: 0.5em;
+    font-size: 2.2rem;
+    font-weight: 650;
+  }
+
+  .home-module,
+  .sidebar > [itemtype="http://schema.org/Person"],
+  .home-section-nav {
+    min-width: 0;
+    border: 1px solid $academic-border;
+    border-radius: $home-radius;
+    background-color: $home-panel;
+  }
+
+  .home-module {
+    margin-top: 1rem;
+    padding: clamp(1rem, 2.2vw, 1.65rem);
+
+    > :last-child {
+      margin-bottom: 0;
+    }
+
+    > h2 {
+      margin: 0 0 0.65rem;
+      padding-bottom: 0.45rem;
+      font-size: 1.55rem;
+      font-weight: 650;
+      line-height: 1.2;
+    }
+  }
+
+  .home-module--intro {
+    margin-top: 0;
+
+    p:first-child {
+      font-size: 1.05em;
+    }
+  }
+
+  .sidebar > [itemtype="http://schema.org/Person"],
+  .home-section-nav {
+    padding: 0.9rem;
+  }
+
+  .sidebar .author__avatar img {
+    max-width: 104px;
+    padding: 0;
+    border-radius: $home-radius;
+  }
+
+  .sidebar .author__name {
+    font-weight: 650;
+  }
+
+  .sidebar .author__bio {
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+
+  .home-section-nav {
+    display: none;
+    margin-top: 0.65rem;
+    font-family: $home-sans;
+
+    p {
+      margin: 0 0 0.45rem;
+      color: $academic-heading;
+      font-weight: 650;
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    a {
+      display: block;
+      padding: 0.3rem 0;
+    }
+  }
+
+  @include breakpoint($large) {
+    #main > .sidebar {
+      position: sticky;
+      top: 1rem;
+    }
+
+    .home-section-nav {
+      display: block;
+    }
+  }
+
+  .research-directions {
+    gap: 0.75rem;
+    margin: 0.8rem 0 0;
+  }
+
+  .research-directions__item,
+  .research-directions__item + .research-directions__item {
+    margin: 0;
+    padding: 0.9rem 1rem;
+    border: 1px solid $academic-border;
+    border-radius: $home-radius;
+    background: $home-inset;
+
+    h3 {
+      color: $academic-link-solid;
+      font-size: 1.2rem;
+      font-weight: 650;
+    }
+  }
+
+  .home-module--publications > ol {
+    margin: 0;
+    padding-left: 1.8em;
+
+    > li {
+      margin: 0 0 0.55rem;
+      padding: 0.6rem 0.75rem;
+      border: 1px solid $academic-border;
+      border-radius: $home-radius;
+      background: $home-inset;
+      font-size: 0.9em;
+      overflow-wrap: anywhere;
+
+      > p {
+        margin: 0;
+      }
+    }
+
+    > li:last-child {
+      margin-bottom: 0;
+    }
+
+    > li::marker {
+      color: $academic-link-solid;
+      font-variant-numeric: tabular-nums;
+    }
+  }
+
+  .home-publication-title {
+    color: $academic-heading;
+    font-weight: 650;
+  }
+
+  .honors-list {
+    margin-top: 0;
+    border-top: 0;
+
+    li {
+      padding: 0.6rem 0.75rem;
+      border: 1px solid $academic-border;
+      border-radius: $home-radius;
+      background: $home-inset;
+    }
+
+    li + li {
+      margin-top: 0.5rem;
+    }
+
+    .honors-list__date {
+      color: $academic-link-solid;
+      font-weight: 600;
+    }
+  }
+
+  .quote-audio {
+    margin: 1rem 0;
+    border-radius: $home-radius;
+  }
+}
+
 @media (max-width: 600px) {
   body.academic-wide .honors-list li {
     grid-template-columns: minmax(0, 1fr);
